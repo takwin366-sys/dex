@@ -1,0 +1,5 @@
+{
+  "name": "Copy of DrexBanana",
+  "description": "An AI-powered image editing tool that allows you to apply single or multiple prompts to a batch of images, leveraging the Gemini API to generate creative variations.",
+  "requestFramePermissions": []
+}
